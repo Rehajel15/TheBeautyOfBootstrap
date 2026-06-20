@@ -1,0 +1,726 @@
+<!doctype html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta name="description" content="The Beauty of Bootstrap – an interactive showcase page built entirely with Bootstrap 5.3.">
+  <meta name="author" content="The Beauty of Bootstrap">
+  <meta name="theme-color" content="#7952b3">
+  <title>The Beauty of Bootstrap · Showcase</title>
+
+  <!-- Bootstrap 5.3 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <!-- Minimal custom refinements (animations / gradients) -->
+  <link href="assets/css/custom.css" rel="stylesheet">
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><text y='14' font-size='14'>🅱️</text></svg>">
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="80" tabindex="0">
+
+  <!-- ============================ NAVBAR ============================ -->
+  <nav id="mainNav" class="navbar navbar-expand-lg bg-body-tertiary border-bottom sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="#start">
+        <i class="bi bi-bootstrap-fill text-primary fs-3"></i>
+        <span>The Beauty of <span class="text-primary">Bootstrap</span></span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navContent"
+              aria-controls="navContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navContent">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="#start">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+          <li class="nav-item"><a class="nav-link" href="#grid">Grid</a></li>
+          <li class="nav-item"><a class="nav-link" href="#components">Components</a></li>
+          <li class="nav-item"><a class="nav-link" href="#showcase">Showcase</a></li>
+          <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+        </ul>
+        <div class="d-flex align-items-center gap-2 ms-lg-3">
+          <!-- Theme toggle: uses Bootstrap 5.3 color modes -->
+          <button id="themeToggle" class="btn btn-outline-secondary" type="button"
+                  data-bs-toggle="tooltip" data-bs-title="Toggle light/dark" aria-label="Toggle color mode">
+            <i class="bi bi-moon-stars-fill" data-theme-icon></i>
+          </button>
+          <a class="btn btn-primary" href="#contact">Get started</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============================ HERO ============================ -->
+  <header id="start" class="hero text-white position-relative overflow-hidden">
+    <div class="container position-relative py-5 py-lg-6">
+      <div class="row align-items-center g-5 min-vh-75">
+        <div class="col-lg-7" data-reveal>
+          <span class="badge rounded-pill text-bg-light text-primary fw-semibold mb-3 px-3 py-2">
+            <i class="bi bi-stars me-1"></i> Bootstrap v5.3 · Mobile First
+          </span>
+          <h1 class="display-2 fw-bold lh-1 mb-3">
+            The <span class="text-warning">Beauty</span><br>of Bootstrap.
+          </h1>
+          <p class="lead fs-4 text-white-75 mb-4 pe-lg-5">
+            The world's most popular CSS framework. Responsive, elegant and lightning fast –
+            and this entire page is built <strong>using nothing but Bootstrap</strong>.
+          </p>
+          <div class="d-flex flex-wrap gap-3">
+            <a href="#features" class="btn btn-light btn-lg px-4 fw-semibold">
+              <i class="bi bi-rocket-takeoff me-2"></i>Discover
+            </a>
+            <a href="#grid" class="btn btn-outline-light btn-lg px-4">
+              How it works
+            </a>
+          </div>
+          <div class="d-flex flex-wrap gap-4 mt-5 text-white-75">
+            <div><span class="fs-3 fw-bold text-white" data-count="2011">0</span><br><small>Since</small></div>
+            <div class="vr opacity-50"></div>
+            <div><span class="fs-3 fw-bold text-white" data-count="20">0</span><span class="fs-3 fw-bold text-white">+</span><br><small>Components</small></div>
+            <div class="vr opacity-50"></div>
+            <div><span class="fs-3 fw-bold text-white" data-count="100">0</span><span class="fs-3 fw-bold text-white">%</span><br><small>Responsive</small></div>
+          </div>
+        </div>
+        <div class="col-lg-5" data-reveal>
+          <!-- Browser mockup, built entirely from Bootstrap cards -->
+          <div class="card shadow-lg border-0 rounded-4 overflow-hidden float-animation">
+            <div class="card-header bg-body-tertiary d-flex align-items-center gap-2 py-2">
+              <span class="d-inline-block rounded-circle bg-danger" style="width:.7rem;height:.7rem"></span>
+              <span class="d-inline-block rounded-circle bg-warning" style="width:.7rem;height:.7rem"></span>
+              <span class="d-inline-block rounded-circle bg-success" style="width:.7rem;height:.7rem"></span>
+              <span class="ms-2 small text-body-secondary font-monospace">localhost:8080</span>
+            </div>
+            <div class="card-body text-body bg-body">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <h5 class="card-title mb-0">Dashboard</h5>
+                <span class="badge text-bg-success">Live</span>
+              </div>
+              <div class="progress mb-2" role="progressbar" aria-label="Load" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar bg-primary" style="width:75%">75%</div>
+              </div>
+              <div class="progress mb-3" role="progressbar" aria-label="Memory" aria-valuenow="45" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar bg-info" style="width:45%">45%</div>
+              </div>
+              <div class="row g-2 text-center">
+                <div class="col"><div class="p-2 rounded-3 bg-primary-subtle text-primary-emphasis fw-semibold">1.2k</div></div>
+                <div class="col"><div class="p-2 rounded-3 bg-success-subtle text-success-emphasis fw-semibold">+18%</div></div>
+                <div class="col"><div class="p-2 rounded-3 bg-warning-subtle text-warning-emphasis fw-semibold">★ 4.9</div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Wave transition -->
+    <div class="hero-wave">
+      <svg viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+        <path fill="var(--bs-body-bg)" d="M0,64L80,69.3C160,75,320,85,480,80C640,75,800,53,960,48C1120,43,1280,53,1360,58.7L1440,64L1440,120L0,120Z"></path>
+      </svg>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============================ FEATURES ============================ -->
+    <section id="features" class="py-6">
+      <div class="container">
+        <div class="text-center mx-auto mb-5" style="max-width:720px" data-reveal>
+          <span class="badge text-bg-primary-subtle text-primary fw-semibold mb-2">Why Bootstrap?</span>
+          <h2 class="display-5 fw-bold">Everything you need – ready out of the box</h2>
+          <p class="lead text-body-secondary">A thoughtful system of grid, components and utilities. Write less CSS, design more.</p>
+        </div>
+
+        <div class="row g-4">
+          <!-- Card -->
+          <div class="col-md-6 col-lg-4" data-reveal>
+            <div class="card h-100 border-0 shadow-sm hover-lift">
+              <div class="card-body p-4">
+                <div class="feature-icon bg-primary-subtle text-primary mb-3"><i class="bi bi-grid-3x3-gap-fill"></i></div>
+                <h5 class="card-title fw-bold">Responsive Grid</h5>
+                <p class="card-text text-body-secondary">A 12-column flexbox grid with five breakpoints. Layouts that adapt automatically from phone to 4K.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4" data-reveal>
+            <div class="card h-100 border-0 shadow-sm hover-lift">
+              <div class="card-body p-4">
+                <div class="feature-icon bg-success-subtle text-success mb-3"><i class="bi bi-puzzle-fill"></i></div>
+                <h5 class="card-title fw-bold">20+ Components</h5>
+                <p class="card-text text-body-secondary">Navbars, modals, carousels, toasts, accordions – pre-styled, accessible and ready to use.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4" data-reveal>
+            <div class="card h-100 border-0 shadow-sm hover-lift">
+              <div class="card-body p-4">
+                <div class="feature-icon bg-info-subtle text-info mb-3"><i class="bi bi-moon-stars-fill"></i></div>
+                <h5 class="card-title fw-bold">Dark Mode</h5>
+                <p class="card-text text-body-secondary">Built-in color modes since 5.3. A single attribute is all it takes – try the toggle in the top right!</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4" data-reveal>
+            <div class="card h-100 border-0 shadow-sm hover-lift">
+              <div class="card-body p-4">
+                <div class="feature-icon bg-warning-subtle text-warning mb-3"><i class="bi bi-magic"></i></div>
+                <h5 class="card-title fw-bold">Utility Classes</h5>
+                <p class="card-text text-body-secondary">Spacing, colors, flexbox, typography – hundreds of helper classes for fast prototyping without CSS.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4" data-reveal>
+            <div class="card h-100 border-0 shadow-sm hover-lift">
+              <div class="card-body p-4">
+                <div class="feature-icon bg-danger-subtle text-danger mb-3"><i class="bi bi-sliders"></i></div>
+                <h5 class="card-title fw-bold">Customizable with Sass</h5>
+                <p class="card-text text-body-secondary">Override any color, spacing value or breakpoint through CSS variables and Sass maps.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4" data-reveal>
+            <div class="card h-100 border-0 shadow-sm hover-lift">
+              <div class="card-body p-4">
+                <div class="feature-icon bg-primary-subtle text-primary mb-3"><i class="bi bi-people-fill"></i></div>
+                <h5 class="card-title fw-bold">Huge Community</h5>
+                <p class="card-text text-body-secondary">Millions of websites, countless themes and tutorials. Bootstrap is one of the most-used open-source projects.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ GRID DEMO ============================ -->
+    <section id="grid" class="py-6 bg-body-tertiary">
+      <div class="container">
+        <div class="text-center mx-auto mb-5" style="max-width:720px" data-reveal>
+          <span class="badge text-bg-primary-subtle text-primary fw-semibold mb-2">The Core</span>
+          <h2 class="display-5 fw-bold">The 12-Column Grid</h2>
+          <p class="lead text-body-secondary">Resize your window and watch the layout rearrange itself.</p>
+        </div>
+
+        <div class="grid-demo mb-4" data-reveal>
+          <div class="row g-3 text-center mb-3">
+            <div class="col-4"><div class="grid-box">col-4</div></div>
+            <div class="col-4"><div class="grid-box">col-4</div></div>
+            <div class="col-4"><div class="grid-box">col-4</div></div>
+          </div>
+          <div class="row g-3 text-center mb-3">
+            <div class="col-6 col-md-3"><div class="grid-box">6 / md-3</div></div>
+            <div class="col-6 col-md-3"><div class="grid-box">6 / md-3</div></div>
+            <div class="col-6 col-md-3"><div class="grid-box">6 / md-3</div></div>
+            <div class="col-6 col-md-3"><div class="grid-box">6 / md-3</div></div>
+          </div>
+          <div class="row g-3 text-center">
+            <div class="col-12 col-md-8"><div class="grid-box grid-box-accent">col-12 / md-8</div></div>
+            <div class="col-12 col-md-4"><div class="grid-box grid-box-accent">col-12 / md-4</div></div>
+          </div>
+        </div>
+
+        <div class="row justify-content-center" data-reveal>
+          <div class="col-lg-10">
+            <div class="card border-0 shadow-sm">
+              <div class="card-header bg-body d-flex align-items-center justify-content-between">
+                <span class="font-monospace small text-body-secondary"><i class="bi bi-code-slash me-1"></i>HTML</span>
+                <button class="btn btn-sm btn-outline-secondary" data-copy="#gridCode" data-bs-toggle="tooltip" data-bs-title="Copy to clipboard">
+                  <i class="bi bi-clipboard"></i>
+                </button>
+              </div>
+<pre class="mb-0 p-3 rounded-bottom bg-body text-body"><code id="gridCode">&lt;div class="row"&gt;
+  &lt;div class="col-6 col-md-3"&gt;Column&lt;/div&gt;
+  &lt;div class="col-6 col-md-3"&gt;Column&lt;/div&gt;
+  &lt;div class="col-6 col-md-3"&gt;Column&lt;/div&gt;
+  &lt;div class="col-6 col-md-3"&gt;Column&lt;/div&gt;
+&lt;/div&gt;</code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ COMPONENTS ============================ -->
+    <section id="components" class="py-6">
+      <div class="container">
+        <div class="text-center mx-auto mb-5" style="max-width:720px" data-reveal>
+          <span class="badge text-bg-primary-subtle text-primary fw-semibold mb-2">Building Blocks</span>
+          <h2 class="display-5 fw-bold">Components in Action</h2>
+          <p class="lead text-body-secondary">A small selection – every element is interactive. Give it a try!</p>
+        </div>
+
+        <!-- Buttons & Badges -->
+        <div class="row g-4 mb-4" data-reveal>
+          <div class="col-lg-6">
+            <div class="card h-100 border-0 shadow-sm">
+              <div class="card-body p-4">
+                <h5 class="fw-bold mb-3"><i class="bi bi-hand-index-thumb me-2 text-primary"></i>Buttons</h5>
+                <div class="d-flex flex-wrap gap-2 mb-3">
+                  <button class="btn btn-primary">Primary</button>
+                  <button class="btn btn-secondary">Secondary</button>
+                  <button class="btn btn-success">Success</button>
+                  <button class="btn btn-danger">Danger</button>
+                  <button class="btn btn-warning">Warning</button>
+                  <button class="btn btn-info">Info</button>
+                </div>
+                <div class="d-flex flex-wrap gap-2">
+                  <button class="btn btn-outline-primary">Outline</button>
+                  <button class="btn btn-primary rounded-pill">Pill</button>
+                  <button class="btn btn-primary btn-sm">Small</button>
+                  <button class="btn btn-primary btn-lg">Large</button>
+                  <button class="btn btn-primary" type="button" disabled>
+                    <span class="spinner-border spinner-border-sm" aria-hidden="true"></span>
+                    <span role="status">Loading…</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="card h-100 border-0 shadow-sm">
+              <div class="card-body p-4">
+                <h5 class="fw-bold mb-3"><i class="bi bi-tags-fill me-2 text-primary"></i>Badges & Alerts</h5>
+                <div class="d-flex flex-wrap gap-2 mb-3">
+                  <span class="badge text-bg-primary">New</span>
+                  <span class="badge text-bg-success">Success</span>
+                  <span class="badge text-bg-danger">Error</span>
+                  <span class="badge rounded-pill text-bg-info">12 messages</span>
+                  <span class="badge text-bg-dark"><i class="bi bi-star-fill me-1"></i>Pro</span>
+                </div>
+                <div class="alert alert-success d-flex align-items-center mb-2" role="alert">
+                  <i class="bi bi-check-circle-fill me-2"></i>
+                  <div>Everything saved!</div>
+                </div>
+                <div class="alert alert-warning alert-dismissible fade show mb-0" role="alert">
+                  <i class="bi bi-exclamation-triangle-fill me-2"></i>
+                  You can dismiss this message.
+                  <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive triggers -->
+        <div class="row g-4 mb-4" data-reveal>
+          <div class="col-lg-6">
+            <div class="card h-100 border-0 shadow-sm">
+              <div class="card-body p-4">
+                <h5 class="fw-bold mb-3"><i class="bi bi-window-stack me-2 text-primary"></i>Overlays</h5>
+                <p class="text-body-secondary small">Modals, offcanvas, toasts, tooltips & popovers – all without writing any JavaScript.</p>
+                <div class="d-flex flex-wrap gap-2">
+                  <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#demoModal"><i class="bi bi-window me-1"></i>Modal</button>
+                  <button class="btn btn-success" data-bs-toggle="offcanvas" data-bs-target="#demoOffcanvas"><i class="bi bi-layout-sidebar me-1"></i>Offcanvas</button>
+                  <button class="btn btn-info" id="toastBtn"><i class="bi bi-bell me-1"></i>Toast</button>
+                  <button class="btn btn-secondary" data-bs-toggle="tooltip" data-bs-title="Hello from the tooltip 👋">Tooltip</button>
+                  <button class="btn btn-secondary" data-bs-toggle="popover" data-bs-title="Popover" data-bs-content="With more content and a title.">Popover</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="card h-100 border-0 shadow-sm">
+              <div class="card-body p-4">
+                <h5 class="fw-bold mb-3"><i class="bi bi-bar-chart-line-fill me-2 text-primary"></i>Progress & Status</h5>
+                <label class="form-label small mb-1">Download</label>
+                <div class="progress mb-3" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-bar progress-bar-striped progress-bar-animated" style="width:80%">80%</div>
+                </div>
+                <label class="form-label small mb-1">Multi-status</label>
+                <div class="progress-stacked mb-3">
+                  <div class="progress" role="progressbar" style="width:35%"><div class="progress-bar bg-success">35%</div></div>
+                  <div class="progress" role="progressbar" style="width:25%"><div class="progress-bar bg-warning text-dark">25%</div></div>
+                  <div class="progress" role="progressbar" style="width:15%"><div class="progress-bar bg-danger">15%</div></div>
+                </div>
+                <div class="d-flex align-items-center gap-3">
+                  <div class="spinner-border text-primary" role="status"><span class="visually-hidden">Loading…</span></div>
+                  <div class="spinner-grow text-success" role="status"><span class="visually-hidden">Loading…</span></div>
+                  <div class="placeholder-glow flex-grow-1">
+                    <span class="placeholder col-12 rounded"></span>
+                    <span class="placeholder col-8 rounded"></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tabs + List group -->
+        <div class="row g-4" data-reveal>
+          <div class="col-lg-7">
+            <div class="card h-100 border-0 shadow-sm">
+              <div class="card-body p-4">
+                <h5 class="fw-bold mb-3"><i class="bi bi-segmented-nav me-2 text-primary"></i>Tabs</h5>
+                <ul class="nav nav-pills mb-3" id="demoTab" role="tablist">
+                  <li class="nav-item" role="presentation">
+                    <button class="nav-link active" data-bs-toggle="pill" data-bs-target="#tab1" type="button" role="tab">Overview</button>
+                  </li>
+                  <li class="nav-item" role="presentation">
+                    <button class="nav-link" data-bs-toggle="pill" data-bs-target="#tab2" type="button" role="tab">Details</button>
+                  </li>
+                  <li class="nav-item" role="presentation">
+                    <button class="nav-link" data-bs-toggle="pill" data-bs-target="#tab3" type="button" role="tab">More</button>
+                  </li>
+                </ul>
+                <div class="tab-content">
+                  <div class="tab-pane fade show active" id="tab1" role="tabpanel">
+                    <p class="mb-0 text-body-secondary">Tabs switch content without reloading the page – entirely driven by data attributes.</p>
+                  </div>
+                  <div class="tab-pane fade" id="tab2" role="tabpanel">
+                    <p class="mb-0 text-body-secondary">Each tab can hold any content: text, forms, tables or whole layouts.</p>
+                  </div>
+                  <div class="tab-pane fade" id="tab3" role="tabpanel">
+                    <p class="mb-0 text-body-secondary">Also available as <code>nav-tabs</code>, <code>nav-pills</code> or vertical – whatever you prefer.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-5">
+            <div class="card h-100 border-0 shadow-sm">
+              <div class="card-body p-4">
+                <h5 class="fw-bold mb-3"><i class="bi bi-list-check me-2 text-primary"></i>List Group</h5>
+                <div class="list-group list-group-flush">
+                  <a href="#" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center">
+                    Inbox <span class="badge text-bg-primary rounded-pill">14</span>
+                  </a>
+                  <a href="#" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center active">
+                    Favorites <span class="badge text-bg-light text-primary rounded-pill">3</span>
+                  </a>
+                  <a href="#" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center">
+                    Drafts <span class="badge text-bg-secondary rounded-pill">2</span>
+                  </a>
+                  <a href="#" class="list-group-item list-group-item-action disabled">Trash (empty)</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ SHOWCASE (carousel + cards) ============================ -->
+    <section id="showcase" class="py-6 bg-body-tertiary">
+      <div class="container">
+        <div class="text-center mx-auto mb-5" style="max-width:720px" data-reveal>
+          <span class="badge text-bg-primary-subtle text-primary fw-semibold mb-2">Inspiration</span>
+          <h2 class="display-5 fw-bold">See for yourself</h2>
+          <p class="lead text-body-secondary">A carousel and a few cards – nicely combined with gradients and shadows.</p>
+        </div>
+
+        <div class="row g-4 align-items-stretch">
+          <!-- Carousel -->
+          <div class="col-lg-7" data-reveal>
+            <div id="showcaseCarousel" class="carousel slide carousel-fade h-100 rounded-4 overflow-hidden shadow" data-bs-ride="carousel">
+              <div class="carousel-indicators">
+                <button type="button" data-bs-target="#showcaseCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#showcaseCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#showcaseCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+              </div>
+              <div class="carousel-inner h-100">
+                <div class="carousel-item active h-100">
+                  <div class="slide slide-1 d-flex align-items-center justify-content-center text-center text-white">
+                    <div><i class="bi bi-palette2 display-1"></i><h3 class="mt-3 fw-bold">Color System</h3><p class="mb-0">Theming via CSS variables</p></div>
+                  </div>
+                </div>
+                <div class="carousel-item h-100">
+                  <div class="slide slide-2 d-flex align-items-center justify-content-center text-center text-white">
+                    <div><i class="bi bi-phone display-1"></i><h3 class="mt-3 fw-bold">Mobile First</h3><p class="mb-0">Looks great everywhere</p></div>
+                  </div>
+                </div>
+                <div class="carousel-item h-100">
+                  <div class="slide slide-3 d-flex align-items-center justify-content-center text-center text-white">
+                    <div><i class="bi bi-lightning-charge-fill display-1"></i><h3 class="mt-3 fw-bold">Fast</h3><p class="mb-0">Ready in minutes</p></div>
+                  </div>
+                </div>
+              </div>
+              <button class="carousel-control-prev" type="button" data-bs-target="#showcaseCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span><span class="visually-hidden">Previous</span>
+              </button>
+              <button class="carousel-control-next" type="button" data-bs-target="#showcaseCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span><span class="visually-hidden">Next</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Profile card + pricing -->
+          <div class="col-lg-5" data-reveal>
+            <div class="d-flex flex-column gap-4 h-100">
+              <div class="card border-0 shadow-sm text-center">
+                <div class="card-body p-4">
+                  <div class="avatar bg-primary bg-gradient text-white mx-auto mb-3">BS</div>
+                  <h5 class="card-title mb-0 fw-bold">Bootstrap Fan</h5>
+                  <p class="text-body-secondary small">Frontend Developer</p>
+                  <div class="d-flex justify-content-center gap-2">
+                    <a href="#" class="btn btn-sm btn-outline-primary rounded-circle" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+                    <a href="#" class="btn btn-sm btn-outline-primary rounded-circle" aria-label="GitHub"><i class="bi bi-github"></i></a>
+                    <a href="#" class="btn btn-sm btn-outline-primary rounded-circle" aria-label="Dribbble"><i class="bi bi-dribbble"></i></a>
+                  </div>
+                </div>
+              </div>
+              <div class="card border-primary border-2 shadow-sm flex-grow-1">
+                <div class="card-body p-4 d-flex flex-column">
+                  <div class="d-flex justify-content-between align-items-start">
+                    <h5 class="fw-bold mb-0">Pro Plan</h5>
+                    <span class="badge text-bg-primary">Popular</span>
+                  </div>
+                  <p class="display-6 fw-bold my-2">$0<small class="fs-6 fw-normal text-body-secondary">/forever</small></p>
+                  <ul class="list-unstyled text-body-secondary mb-4">
+                    <li><i class="bi bi-check-lg text-success me-2"></i>Open source</li>
+                    <li><i class="bi bi-check-lg text-success me-2"></i>All components</li>
+                    <li><i class="bi bi-check-lg text-success me-2"></i>Huge community</li>
+                  </ul>
+                  <a href="#contact" class="btn btn-primary mt-auto">Get started</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ FAQ (accordion) ============================ -->
+    <section id="faq" class="py-6">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-5" data-reveal>
+            <span class="badge text-bg-primary-subtle text-primary fw-semibold mb-2">Questions?</span>
+            <h2 class="display-5 fw-bold">Frequently Asked Questions</h2>
+            <p class="lead text-body-secondary">Briefly explained: why Bootstrap is such a great choice.</p>
+            <a href="https://getbootstrap.com" target="_blank" rel="noopener" class="btn btn-outline-primary">
+              <i class="bi bi-box-arrow-up-right me-1"></i>Official docs
+            </a>
+          </div>
+          <div class="col-lg-7" data-reveal>
+            <div class="accordion accordion-flush" id="faqAccordion">
+              <div class="accordion-item border rounded-3 mb-2 overflow-hidden">
+                <h3 class="accordion-header">
+                  <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                    What exactly is Bootstrap?
+                  </button>
+                </h3>
+                <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body text-body-secondary">Bootstrap is an open-source CSS framework with a responsive grid, ready-made components and hundreds of utility classes. It lets you build modern, mobile-optimized interfaces in record time.</div>
+                </div>
+              </div>
+              <div class="accordion-item border rounded-3 mb-2 overflow-hidden">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                    Do I need to know JavaScript?
+                  </button>
+                </h3>
+                <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body text-body-secondary">For most components, no. Modals, dropdowns, tabs and carousels work via data attributes – without a single line of your own JavaScript.</div>
+                </div>
+              </div>
+              <div class="accordion-item border rounded-3 mb-2 overflow-hidden">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                    Can I customize the design?
+                  </button>
+                </h3>
+                <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body text-body-secondary">Absolutely. Through CSS variables, Sass maps and the utility API, Bootstrap can be fully adapted to your brand – colors, fonts, spacing and more.</div>
+                </div>
+              </div>
+              <div class="accordion-item border rounded-3 overflow-hidden">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                    Is it really free?
+                  </button>
+                </h3>
+                <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body text-body-secondary">Yes. Bootstrap is released under the MIT license and is completely free for both personal and commercial projects.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ CONTACT / CTA ============================ -->
+    <section id="contact" class="py-6 bg-body-tertiary">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-8" data-reveal>
+            <div class="card border-0 shadow-lg overflow-hidden">
+              <div class="row g-0">
+                <div class="col-md-5 cta-side text-white d-flex flex-column justify-content-center p-4 p-lg-5">
+                  <h3 class="fw-bold mb-3">Get in touch</h3>
+                  <p class="text-white-75 mb-4">A simple, validated form – built, of course, from Bootstrap form controls.</p>
+                  <ul class="list-unstyled small mb-0">
+                    <li class="mb-2"><i class="bi bi-envelope-fill me-2"></i>hello@bootstrap-demo.test</li>
+                    <li class="mb-2"><i class="bi bi-telephone-fill me-2"></i>+1 555 123 4567</li>
+                    <li><i class="bi bi-geo-alt-fill me-2"></i>Internet, Worldwide</li>
+                  </ul>
+                </div>
+                <div class="col-md-7">
+                  <div class="card-body p-4 p-lg-5">
+                    <form class="row g-3 needs-validation" novalidate>
+                      <div class="col-md-6">
+                        <label for="name" class="form-label">Name</label>
+                        <div class="input-group">
+                          <span class="input-group-text"><i class="bi bi-person"></i></span>
+                          <input type="text" class="form-control" id="name" placeholder="John Doe" required>
+                          <div class="invalid-feedback">Please enter your name.</div>
+                        </div>
+                      </div>
+                      <div class="col-md-6">
+                        <label for="email" class="form-label">Email</label>
+                        <div class="input-group">
+                          <span class="input-group-text"><i class="bi bi-at"></i></span>
+                          <input type="email" class="form-control" id="email" placeholder="john@mail.com" required>
+                          <div class="invalid-feedback">Please enter a valid email.</div>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <label for="topic" class="form-label">Topic</label>
+                        <select class="form-select" id="topic" required>
+                          <option value="">Please choose…</option>
+                          <option>General question</option>
+                          <option>Collaboration</option>
+                          <option>Just saying "Hi"</option>
+                        </select>
+                        <div class="invalid-feedback">Please choose a topic.</div>
+                      </div>
+                      <div class="col-12">
+                        <label for="msg" class="form-label">Message</label>
+                        <textarea class="form-control" id="msg" rows="3" placeholder="Your message…" required></textarea>
+                        <div class="invalid-feedback">Please write us something.</div>
+                      </div>
+                      <div class="col-12">
+                        <div class="form-check">
+                          <input class="form-check-input" type="checkbox" id="agree" required>
+                          <label class="form-check-label" for="agree">I love Bootstrap 💜</label>
+                          <div class="invalid-feedback">You simply have to 😉</div>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <button class="btn btn-primary w-100" type="submit"><i class="bi bi-send me-1"></i>Submit</button>
+                      </div>
+                      <div class="col-12">
+                        <div id="formSuccess" class="alert alert-success mb-0 d-none" role="alert">
+                          <i class="bi bi-check-circle-fill me-2"></i>Thanks! (This is a demo – nothing is actually sent.)
+                        </div>
+                      </div>
+                    </form>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================ FOOTER ============================ -->
+  <footer class="bg-dark text-light pt-5 pb-4" data-bs-theme="dark">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <a class="navbar-brand fw-bold d-flex align-items-center gap-2 text-light mb-2" href="#start">
+            <i class="bi bi-bootstrap-fill text-primary fs-3"></i> The Beauty of Bootstrap
+          </a>
+          <p class="text-secondary small">A demo page that shows how beautiful and powerful Bootstrap is – built 100% with Bootstrap components and utilities.</p>
+          <div class="d-flex gap-2">
+            <a href="https://github.com/twbs/bootstrap" target="_blank" rel="noopener" class="btn btn-outline-light btn-sm rounded-circle" aria-label="GitHub"><i class="bi bi-github"></i></a>
+            <a href="https://getbootstrap.com" target="_blank" rel="noopener" class="btn btn-outline-light btn-sm rounded-circle" aria-label="Web"><i class="bi bi-globe"></i></a>
+            <a href="https://twitter.com/getbootstrap" target="_blank" rel="noopener" class="btn btn-outline-light btn-sm rounded-circle" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6 class="fw-bold text-uppercase small">Page</h6>
+          <ul class="nav flex-column">
+            <li class="nav-item"><a class="nav-link px-0 py-1 text-secondary" href="#features">Features</a></li>
+            <li class="nav-item"><a class="nav-link px-0 py-1 text-secondary" href="#grid">Grid</a></li>
+            <li class="nav-item"><a class="nav-link px-0 py-1 text-secondary" href="#components">Components</a></li>
+            <li class="nav-item"><a class="nav-link px-0 py-1 text-secondary" href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6 class="fw-bold text-uppercase small">Resources</h6>
+          <ul class="nav flex-column">
+            <li class="nav-item"><a class="nav-link px-0 py-1 text-secondary" href="https://getbootstrap.com/docs" target="_blank" rel="noopener">Documentation</a></li>
+            <li class="nav-item"><a class="nav-link px-0 py-1 text-secondary" href="https://icons.getbootstrap.com" target="_blank" rel="noopener">Icons</a></li>
+            <li class="nav-item"><a class="nav-link px-0 py-1 text-secondary" href="https://getbootstrap.com/docs/5.3/examples/" target="_blank" rel="noopener">Examples</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4">
+          <h6 class="fw-bold text-uppercase small">Newsletter</h6>
+          <p class="text-secondary small">Stay up to date (demo).</p>
+          <form class="d-flex gap-2" onsubmit="return false">
+            <input type="email" class="form-control form-control-sm" placeholder="Email" aria-label="Email">
+            <button class="btn btn-primary btn-sm flex-shrink-0" type="submit">Subscribe</button>
+          </form>
+        </div>
+      </div>
+      <hr class="border-secondary my-4">
+      <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+        <p class="small text-secondary mb-0">© 2026 The Beauty of Bootstrap · Demo project</p>
+        <p class="small text-secondary mb-0">Built with <i class="bi bi-heart-fill text-danger"></i> and <a href="https://getbootstrap.com" class="link-light" target="_blank" rel="noopener">Bootstrap 5.3</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================ Back to Top ============================ -->
+  <button id="backToTop" class="btn btn-primary rounded-circle shadow position-fixed bottom-0 end-0 m-4 d-none" style="z-index:1030;width:3rem;height:3rem" aria-label="Back to top">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+  <!-- ============================ Offcanvas ============================ -->
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="demoOffcanvas" aria-labelledby="offcanvasLabel">
+    <div class="offcanvas-header">
+      <h5 class="offcanvas-title" id="offcanvasLabel"><i class="bi bi-layout-sidebar me-2"></i>Offcanvas</h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body">
+      <p class="text-body-secondary">A panel that slides in from the side – ideal for mobile menus, shopping carts or filters.</p>
+      <div class="list-group">
+        <a href="#" class="list-group-item list-group-item-action"><i class="bi bi-house-door me-2"></i>Home</a>
+        <a href="#" class="list-group-item list-group-item-action"><i class="bi bi-gear me-2"></i>Settings</a>
+        <a href="#" class="list-group-item list-group-item-action"><i class="bi bi-person me-2"></i>Profile</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================ Modal ============================ -->
+  <div class="modal fade" id="demoModal" tabindex="-1" aria-labelledby="modalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="modalLabel"><i class="bi bi-window me-2 text-primary"></i>Hello from the modal!</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <p>Modals layer over the page and trap focus – perfect for dialogs, confirmations or forms. Fully accessible and triggered without any custom JavaScript.</p>
+          <div class="alert alert-info mb-0"><i class="bi bi-info-circle me-2"></i>Opened with <code>data-bs-toggle="modal"</code>.</div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+          <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Got it</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================ Toast ============================ -->
+  <div class="toast-container position-fixed bottom-0 start-0 p-4" style="z-index:1090">
+    <div id="demoToast" class="toast" role="alert" aria-live="assertive" aria-atomic="true">
+      <div class="toast-header">
+        <i class="bi bi-bell-fill text-primary me-2"></i>
+        <strong class="me-auto">Bootstrap</strong>
+        <small class="text-body-secondary">just now</small>
+        <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button>
+      </div>
+      <div class="toast-body">This is a toast – a subtle notification. 🎉</div>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+          integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script src="assets/js/custom.js"></script>
+</body>
+</html>
